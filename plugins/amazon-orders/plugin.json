@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "amazon-orders",
+  "version": "0.1.2",
+  "description": "Search personal purchases, review spending and import order history from a local Amazon Orders installation."
+}

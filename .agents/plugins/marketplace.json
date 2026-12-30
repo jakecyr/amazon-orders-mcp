@@ -1,0 +1,10 @@
+{
+  "name": "local-order-tools",
+  "interface": {"displayName": "Local Order Tools"},
+  "plugins": [{
+    "name": "amazon-orders",
+    "source": {"source": "local", "path": "./plugins/amazon-orders"},
+    "policy": {"installation": "AVAILABLE", "authentication": "ON_INSTALL"},
+    "category": "Productivity"
+  }]
+}

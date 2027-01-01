@@ -122,7 +122,7 @@ def test_mcp():
             tools = await client.list_tools()
             assert len(tools) == 6
             assert all(
-                t.annotations.readOnlyHint == (t.name != "sync_orders") for t in tools
+                t.annotations.read_only_hint == (t.name != "sync_orders") for t in tools
             )
             result = await client.call_tool(
                 "sync_orders", {"start": START, "end": END, "source": "export"}
